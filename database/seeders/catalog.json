@@ -1,0 +1,137 @@
+{
+    "categories": [
+        {
+            "id": 1,
+            "name": "Fiction",
+            "normalized_name": "fiction",
+            "description": "",
+            "display_order": 1,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 2,
+            "name": "Poetry",
+            "normalized_name": "poetry",
+            "description": "",
+            "display_order": 2,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 3,
+            "name": "Nonfiction",
+            "normalized_name": "nonfiction",
+            "description": "",
+            "display_order": 3,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        }
+    ],
+    "books": [
+        {
+            "id": 1,
+            "title": "The Shape of Silence",
+            "category_id": 1,
+            "description": "A reflective story about finding meaning in the quiet spaces of everyday life.",
+            "cover_image": null,
+            "pdf_file": null,
+            "pdf_filename": null,
+            "price_cents": 34900,
+            "display_order": 1,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 2,
+            "title": "Letters in the Rain",
+            "category_id": 2,
+            "description": "A collection of poems about memory, distance and the beauty of ordinary moments.",
+            "cover_image": null,
+            "pdf_file": null,
+            "pdf_filename": null,
+            "price_cents": 19900,
+            "display_order": 2,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 3,
+            "title": "A Map of Small Things",
+            "category_id": 3,
+            "description": "Thoughtful essays on attention, creativity and living with intention.",
+            "cover_image": null,
+            "pdf_file": null,
+            "pdf_filename": null,
+            "price_cents": 29900,
+            "display_order": 3,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 4,
+            "title": "The Last Blue Hour",
+            "category_id": 1,
+            "description": "An atmospheric tale of unexpected connections and new beginnings.",
+            "cover_image": null,
+            "pdf_file": null,
+            "pdf_filename": null,
+            "price_cents": 39900,
+            "display_order": 4,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 5,
+            "title": "Where the Light Falls",
+            "category_id": 2,
+            "description": "Poetry that explores hope, change and the passage of time.",
+            "cover_image": null,
+            "pdf_file": null,
+            "pdf_filename": null,
+            "price_cents": 24900,
+            "display_order": 5,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        },
+        {
+            "id": 6,
+            "title": "The Gentle Art of Being",
+            "category_id": 3,
+            "description": "A quiet companion for building a more mindful and meaningful life.",
+            "cover_image": null,
+            "pdf_file": null,
+            "pdf_filename": null,
+            "price_cents": 32900,
+            "display_order": 6,
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:02:25.807Z"
+        }
+    ],
+    "landing_content": [
+        {
+            "id": 1,
+            "heading": "Pravin Balasaheb",
+            "subheading": "Korde Final",
+            "description": "Discover thoughtful stories, beautifully imagined worlds and books you'll want to return to.",
+            "book_title": "The Shape of Silence",
+            "book_image": null,
+            "button_text": "Find your next read  ↓",
+            "button_link": "#books",
+            "active": 1,
+            "created_at": "2026-11-29T11:02:25.807Z",
+            "updated_at": "2026-11-29T11:05:27.563Z"
+        }
+    ],
+    "authors": [],
+    "storefront_footer": []
+}
