@@ -83,7 +83,6 @@ nav {
     font-size: 14px
 }
 
-.pill,
 .primary {
     border: 1px solid #253c33;
     border-radius: 100px;
@@ -94,7 +93,6 @@ nav {
     transition: transform .2s, background .2s
 }
 
-.pill:hover,
 .primary:hover {
     transform: translateY(-2px);
     background: #426052
@@ -560,22 +558,6 @@ dialog h2 {
     font-size: 24px
 }
 
-.line {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    border-bottom: 1px solid #ddd6c8;
-    padding: 12px 0
-}
-
-.line button {
-    background: none;
-    border: 1px solid #c4bdaf;
-    border-radius: 5px;
-    padding: 3px 9px
-}
-
 .total {
     font-weight: bold;
     display: flex;
@@ -689,10 +671,6 @@ form select {
     .cover small {
         font-size: 6px
     }
-
-    .pill {
-        padding: 9px 15px
-    }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -778,9 +756,5 @@ dialog {
 
     .art .cover strong {
         font-size: clamp(11px, 3.6vw, 15px);
-    }
-
-    .line {
-        flex-wrap: wrap;
     }
 }
